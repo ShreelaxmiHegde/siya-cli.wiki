@@ -1,25 +1,25 @@
 # 'Init' command implementation
 
 With `siya init` command :
-    - a hidden folder `.siya/` created
-    - inside that folder
-        - `.commits/` committed files
-        - `.staging/` staging file
+    * a hidden folder `.siya/` created
+    * inside that folder
+        * `.commits/` committed files
+        * `.staging/` staging file
 
 *here `.staging/` folder is not created on init. It will be created when a file is added (`siya add file.js`) for the sake of simplicity.
 
-- [`fs`](https://nodejs.org/api/fs.html) Nodejs module
-    - to perform read, write, edit and delete operations by interacting with computer system files and folders.
+* [`fs`](https://nodejs.org/api/fs.html) Nodejs module
+    * to perform read, write, edit and delete operations by interacting with computer system files and folders.
 
-- [`path`](https://nodejs.org/api/path.html) Nodejs module
-    - for working with file and directory paths.
-    - for accessing current directory system path
+* [`path`](https://nodejs.org/api/path.html) Nodejs module
+    * for working with file and directory paths.
+    * for accessing current directory system path
 
-- [`process.cwd()`](https://nodejs.org/api/process.html#processcwd)
-    - returns current working directory
+* [`process.cwd()`](https://nodejs.org/api/process.html#processcwd)
+    * returns current working directory
 
-- [`path.resolve(path1, path2)`](https://nodejs.org/api/path.html#pathresolvepaths)
-    - just like concatinating paths
+* [`path.resolve(path1, path2)`](https://nodejs.org/api/path.html#pathresolvepaths)
+    * just like concatinating paths
 
 
 ---
